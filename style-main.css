@@ -42,6 +42,7 @@ nav {
     border: none;
 }
 
+
 header {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./assets/banner.jpg");
     height: 100vh;
@@ -63,14 +64,24 @@ header {
     align-items: center;
 }
 
-.header-btn{
-    margin-left: 30%;
+.header-container h1 {
+    font-size: 80px;
+    font-weight: bold;
 }
 
-main div h1 {
+.header-container p {
+    font-size: 24px;
+}
+
+.header-btn {
+    margin-left: 40%;
+}
+
+.speakers div h1 {
     text-align: center;
     font-weight: bold;
     margin-top: 80px;
+    font-size: 64px;
 }
 
 .spekar-section {
@@ -86,25 +97,187 @@ main div h1 {
     border-radius: 12px;
 }
 
-.spekar-section div{
+.spekar-section div {
     border: 0.5px solid gray;
     border-radius: 12px;
 }
 
-.spekar-section div h3{
+.spekar-section div h3 {
     color: #0D1B2A;
     margin-left: 24px;
+    font-size: 28px;
 }
 
-.spekar-section div .field{
+.spekar-section div .field {
     margin-left: 24px;
     color: #2563EB;
     margin-top: 24px;
     margin-bottom: 8px;
+    font-size: 18px;
 }
-.spekar-section div .designation{
+
+.spekar-section div .designation {
     margin-left: 24px;
     color: #575757;
     margin-top: 8px;
     margin-bottom: 24px;
+    font-size: 21px;
+}
+
+.secure h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 100px;
+    font-size: 64px;
+}
+
+.secure p {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 12px;
+}
+
+.pricing div {
+    border: 0.5px solid gray;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 32px;
+}
+
+.pricing {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 50px;
+}
+
+.pricing p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.pricing h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-left: 32px;
+}
+
+.common-two ul {
+    list-style: none;
+    margin-bottom: 20px;
+    margin-left: 32px;
+}
+
+.common-two ul li {
+    margin: 10px 0;
+    padding-left: 15px;
+    position: relative;
+    color: #333333;
+}
+
+
+.common-two ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #2563EB;
+}
+
+.common-two ul li::before {
+    color: #2563EB;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+.pricing .first-paragraph {
+    margin-left: 32px;
+    margin-top: 32px;
+    color: #888888;
+}
+
+.pricing .second-paragraph {
+    margin-left: 32px;
+    color: #888888;
+}
+
+.pro {
+    background-color: #0D1B2A;
+}
+
+.pro .pro-first {
+    margin-left: 32px;
+    margin-top: 32px;
+    color: #93C5FD;
+}
+
+.pro .pro-second {
+    margin-left: 32px;
+    color: #FFFFFF;
+}
+
+.pro ul {
+    list-style: none;
+    margin-bottom: 20px;
+    margin-left: 32px;
+}
+
+.pro ul li {
+    margin: 10px 0;
+    padding-left: 15px;
+    position: relative;
+    color: #FFFFFF;
+}
+
+
+.pro ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #2563EB;
+}
+
+.pro ul li::before {
+    color: #2563EB;
+}
+
+.pro h1 {
+    color: #FFFFFF;
+}
+
+.get-started-btn {
+    color: #2563EB;
+    background-color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    padding: 11px 80px;
+    border: 2px solid #2563EB;
+    margin-left: 40px;
+}
+
+.contact-us-btn {
+    background-color: #FFFFFF;
+    color: #0D1B2A;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 11px 80px;
+    border-radius: 12px;
+    border: 2px solid #0D1B2A;
+    margin-left: 40px;
+}
+
+.get-pro-btn {
+    background-color: #1D4ED8;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 11px 80px;
+    border-radius: 12px;
+    border: none;
+    margin-left: 40px;
 }
