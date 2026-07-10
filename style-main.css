@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.universal {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nav-container div ul li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-container div ul li a {
+    text-decoration: none;
+    color: #575757;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.common-btn {
+    background-color: #1D4ED8;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 32px;
+    border-radius: 12px;
+    border: none;
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./assets/banner.jpg");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+.header-container {
+    color: white;
+    text-align: center;
+    display: grid;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-btn{
+    margin-left: 30%;
+}
+
+main div h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 80px;
+}
+
+.spekar-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 60px;
+}
+
+.spekar-section div img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.spekar-section div{
+    border: 0.5px solid gray;
+    border-radius: 12px;
+}
+
+.spekar-section div h3{
+    color: #0D1B2A;
+    margin-left: 24px;
+}
+
+.spekar-section div .field{
+    margin-left: 24px;
+    color: #2563EB;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+.spekar-section div .designation{
+    margin-left: 24px;
+    color: #575757;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
