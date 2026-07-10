@@ -293,7 +293,7 @@ hr {
     cursor: pointer;
 }
 
-/* AI */ 
+/* AI */
 
 .why-attend {
     padding: 80px 20px;
@@ -324,7 +324,7 @@ hr {
     border-radius: 15px;
     padding: 30px;
     transition: 0.3s ease;
-    border: 1px solid rgba(255,255,255,0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .feature-card:hover {
@@ -344,4 +344,35 @@ hr {
 .feature-card p {
     font-size: 14px;
     color: #cbd5f5;
+}
+
+footer {
+    background-color: #7ab3f0;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.icon {
+    display: flex;
+    margin-top: 20px;
+    margin-right: 20px;
+    gap: 10px;
+}
+
+.footer-image {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.privacy-policy {
+    display: flex;
+    margin-left: 20px;
+    gap: 20px;
+}
+
+.copyright{
+    text-align: center;
 }
