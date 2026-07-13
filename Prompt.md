@@ -1,0 +1,2 @@
+Provide ChatGPT the figma design image:
+Here is a design of a DevConf 2026 landing page. Here is a section "Something Missing". "Generate a relevant section with AI". I done with "Secure Your Spot" section. Now could you please suggest me a unique and modern design that this relevant with this whole design and also can be code with only html and css?
